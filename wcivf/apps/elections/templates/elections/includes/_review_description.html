@@ -16,10 +16,9 @@
             {% endblocktrans %}
         {% elif review.reviewing_authority.short_name == "SELF-WLS" %}
             {% blocktrans trimmed with division_unit=review.boundary_changes.0.division_unit%}
-                {{ org_name }} has recently completed a review of their community boundaries.
+                Some of {{org_name}}'s {{ division_unit }} boundaries are changing as result of their recently completed community review.
                 This is done routinely to reflect the changing nature of communities and to ensure fair and equal democratic representation.
                 You can read the final report and recommendations on the <a href="{{ consultation_url }}">Democracy and Boundary Commission Cymru website</a>.
-                Some of these community changes also modify {{org_name}}'s {{ division_unit }} boundaries.
             {% endblocktrans %}
         {% elif review.reviewing_authority.short_name == "BCNI" and review.id == "976" %}
             {% blocktrans trimmed %}
