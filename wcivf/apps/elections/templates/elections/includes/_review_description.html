@@ -21,7 +21,7 @@
                 You can read the final report and recommendations on the <a href="{{ consultation_url }}">Democracy and Boundary Commission Cymru website</a>.
                 Some of these community changes also modify {{org_name}}'s {{ division_unit }} boundaries.
             {% endblocktrans %}
-        {% elif review.reviewing_authority.short_name == "BCNI" %}
+        {% elif review.reviewing_authority.short_name == "BCNI" and review.id == "976" %}
             {% blocktrans trimmed %}
                 In 2023, the Boundary Commission for Northern Ireland (BCNI) completed a review of parliamentary constituency boundaries in Northern Ireland.
                 You can read more about the process, including the final report,
